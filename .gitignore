@@ -1,0 +1,32 @@
+# --- Frontend (Node / Vite) ---
+node_modules/
+dist/
+.vite/
+*.local
+
+# --- Environment ---
+.env
+.env.local
+.env.*.local
+
+# --- Backend (Python) ---
+backend/venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- Ma'lumotlar bazasi va yuklamalar (lokal, deploy'da qayta yaratiladi) ---
+backend/ustaflow.db
+backend/uploads/
+
+# --- Editor / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# --- Deploy ---
+.vercel

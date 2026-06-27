@@ -1,0 +1,182 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a 0%, #1a1a2e 50%, #16213e 100%);
+  color: #e2e8f0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(59, 130, 246, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(59, 130, 246, 0.5);
+}
+
+/* Glass morphism effect */
+.glass {
+  background: rgba(30, 41, 59, 0.5);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.glass-lg {
+  background: rgba(30, 41, 59, 0.4);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.glow-blue {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.3), inset 0 0 20px rgba(59, 130, 246, 0.1);
+}
+
+.glow-green {
+  box-shadow: 0 0 20px rgba(34, 197, 94, 0.3), inset 0 0 20px rgba(34, 197, 94, 0.1);
+}
+
+.glow-red {
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.3), inset 0 0 20px rgba(239, 68, 68, 0.1);
+}
+
+/* Smooth transitions */
+button, a, input {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Loading animation */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.shimmer {
+  animation: shimmer 2s infinite;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.1) 50%, transparent 100%);
+  background-size: 1000px 100%;
+}
+
+/* Leaflet map styling for navigation experience */
+.leaflet-container {
+  background: #0b1220;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: rgba(15, 23, 42, 0.94);
+  color: #e2e8f0;
+  border: 1px solid rgba(51, 65, 85, 0.9);
+}
+
+.smooth-user-marker {
+  transition: transform 1.2s linear;
+}
+
+/* Light mode harmonization */
+.theme-white {
+  color-scheme: light;
+}
+
+.theme-white .content-area .glass,
+.theme-white .content-area .glass-lg {
+  background: rgba(255, 255, 255, 0.78);
+  border-color: rgba(148, 163, 184, 0.35);
+  box-shadow: 0 10px 32px rgba(148, 163, 184, 0.15);
+}
+
+.theme-white .content-area .text-white,
+.theme-white .content-area .text-slate-100,
+.theme-white .content-area .text-slate-200,
+.theme-white .content-area .text-slate-300 {
+  color: #0f172a !important;
+}
+
+.theme-white .content-area .text-slate-400 {
+  color: #334155 !important;
+}
+
+.theme-white .content-area .text-slate-500,
+.theme-white .content-area .text-slate-600 {
+  color: #475569 !important;
+}
+
+.theme-white .content-area .text-blue-400,
+.theme-white .content-area .text-cyan-400 {
+  color: #1d4ed8 !important;
+}
+
+.theme-white .content-area .text-green-400 {
+  color: #047857 !important;
+}
+
+.theme-white .content-area .text-red-400 {
+  color: #b91c1c !important;
+}
+
+.theme-white .content-area [class*='bg-slate-900'],
+.theme-white .content-area [class*='bg-slate-800'],
+.theme-white .content-area [class*='bg-slate-700'] {
+  background-color: rgba(241, 245, 249, 0.9) !important;
+}
+
+.theme-white .content-area [class*='border-slate-700'],
+.theme-white .content-area [class*='border-slate-600'] {
+  border-color: rgba(148, 163, 184, 0.45) !important;
+}
+
+.theme-white .content-area .bg-gradient-to-r.from-blue-500.to-cyan-500,
+.theme-white .content-area .bg-gradient-to-r.from-blue-500.to-blue-600 {
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.22);
+}
+
+.theme-white .content-area .leaflet-container {
+  background: #e2e8f0;
+}
+
+.theme-white .content-area .leaflet-popup-content-wrapper,
+.theme-white .content-area .leaflet-popup-tip {
+  background: rgba(255, 255, 255, 0.96);
+  color: #0f172a;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+}
+
+.theme-white .content-area {
+  background: linear-gradient(180deg, #f3f6fb 0%, #eef2f7 100%);
+}
+
+.theme-white .content-area h1 {
+  color: #0f172a;
+}
+
+.theme-white .content-area .border-b {
+  border-color: rgba(203, 213, 225, 0.8);
+}
