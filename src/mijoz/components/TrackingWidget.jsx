@@ -82,10 +82,6 @@ const TrackingWidget = () => {
     { id: 5, title: "To'lov Tasdiqlandi va Shart To'lov Usulini Tanlash", time: 'Pending', status: 'pending' },
   ]
 
-  const tileLayerUrl = isDark
-    ? 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png'
-    : 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png'
-
   return (
     <motion.section
       initial={{ opacity: 0, y: 18 }}

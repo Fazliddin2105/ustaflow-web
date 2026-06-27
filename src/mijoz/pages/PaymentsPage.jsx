@@ -1,6 +1,6 @@
 ﻿import React, { useState } from 'react'
 import { motion } from 'framer-motion'
-import { CreditCard, DollarSign, FileText, Download } from 'lucide-react'
+import { CreditCard, DollarSign, Download } from 'lucide-react'
 import { useThemeStore, useAppStore } from '../store'
 
 const PaymentsPage = () => {
@@ -145,7 +145,7 @@ const PaymentsPage = () => {
         variants={itemVariants}
         className="space-y-3"
       >
-        {filteredPayments.map((payment, idx) => (
+        {filteredPayments.map((payment) => (
           <motion.div
             key={payment.id}
             whileHover={{ scale: 1.01, x: 8 }}

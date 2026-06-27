@@ -304,7 +304,6 @@ export default function NewOrderPage() {
 
   // ====== LIVE TRACKING ======
   if (phase === 'live') {
-    const current = STEPS[stepIdx]
     return (
       <div className="max-w-5xl mx-auto">
         <div className="mb-5 flex items-center justify-between">

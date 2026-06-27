@@ -70,7 +70,7 @@ export const useLiveTrackingStore = create((set) => ({
   eta: '8 min',
   distance: '2.3 km',
   route: [],
-  updateWorkerLocation: (lat, lng) => set((state) => ({
+  updateWorkerLocation: (lat, lng) => set(() => ({
     workerLocation: { lat, lng }
   })),
 }))

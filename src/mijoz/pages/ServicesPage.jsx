@@ -1,6 +1,6 @@
 ﻿import React, { useState } from 'react'
 import { motion } from 'framer-motion'
-import { Search, Star, MapPin, Clock } from 'lucide-react'
+import { Search, Star } from 'lucide-react'
 import { useThemeStore, useAppStore } from '../store'
 
 const ServicesPage = () => {

@@ -119,7 +119,7 @@ const dummyOrders = [
   },
 ];
 
-export const useOrderStore = create((set, get) => ({
+export const useOrderStore = create((set) => ({
   orders: dummyOrders,
   selectedOrder: null,
   loading: false,

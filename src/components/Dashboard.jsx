@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { YMaps, Map, Placemark, Polyline, ZoomControl, TypeSelector } from '@pbe/react-yandex-maps';
@@ -101,7 +101,8 @@ export const Dashboard = () => {
   const [selectedWorker, setSelectedWorker] = useState(null);
   const [mapState, setMapState] = useState({ center: [41.2995, 69.2401], zoom: 13 });
 
-  const stats = useMemo(() => getOrderStats(), [orders]);
+  // getOrderStats() har renderda buyurtmalardan hisoblaydi (arzon, doim dolzarb)
+  const stats = getOrderStats();
 
   useEffect(() => {
     setMapWorkers(workers);

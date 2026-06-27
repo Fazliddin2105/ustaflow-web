@@ -72,7 +72,6 @@ export const uz = {
   allInOne: 'Hamma bir joyda',
   realTime: 'Real vaqtda yangilanish',
   automation: 'Avtomatik boshqaruv',
-  analytics: 'Batafsil tahlil',
 };
 
 export const getStatusColor = (status) => {

@@ -87,6 +87,12 @@ export default function MapCard({ showActions = true, className = '' }: MapCardP
     return () => clearInterval(timer);
   }, [navigation.status, stepNavigation]);
 
+  // Hooklar har doim bir xil tartibda chaqirilishi kerak — erta return'dan oldin
+  const availableTaskPoints = useMemo(
+    () => upcomingTasks.map((task) => [task.destinationLat, task.destinationLng] as [number, number]),
+    [upcomingTasks]
+  );
+
   if (!currentTask) {
     return (
       <div className="glass-lg rounded-2xl p-6 flex items-center justify-center col-span-1">
@@ -98,10 +104,6 @@ export default function MapCard({ showActions = true, className = '' }: MapCardP
   const mapCenter: [number, number] = [navigation.userPosition.lat, navigation.userPosition.lng];
   const destination: [number, number] = [currentTask.destinationLat, currentTask.destinationLng];
   const route = navigation.routeCoordinates.length > 0 ? navigation.routeCoordinates : [mapCenter, destination];
-  const availableTaskPoints = useMemo(
-    () => upcomingTasks.map((task) => [task.destinationLat, task.destinationLng] as [number, number]),
-    [upcomingTasks]
-  );
 
   const userIcon = createMarker('#3b82f6', 'smooth-user-marker');
   const destinationIcon = createMarker('#ef4444');

@@ -1,6 +1,6 @@
 ﻿import React, { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { X, MapPin, Phone, Star, Clock } from 'lucide-react'
+import { X, Phone, Star, Clock } from 'lucide-react'
 import { useThemeStore, useAppStore } from '../store'
 
 const MyOrdersPage = () => {
@@ -71,7 +71,7 @@ const MyOrdersPage = () => {
         variants={itemVariants}
         className="space-y-4"
       >
-        {orders.map((order, idx) => {
+        {orders.map((order) => {
           const statusInfo = getStatusLabel(order.status)
           return (
             <motion.button

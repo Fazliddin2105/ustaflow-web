@@ -7,7 +7,6 @@ import { formatCurrency, getStatusColor } from '../utils/constants';
 
 export const OrdersPage = ({ userRole }) => {
   const { orders, updateOrder, assignOrder, completeOrder, selectOrder, fetchOrders } = useOrderStore();
-  const { getWorkersBySpecialty } = useWorkerStore();
   const { addNotification } = useNotificationStore();
   const [filterStatus, setFilterStatus] = useState('all');
 

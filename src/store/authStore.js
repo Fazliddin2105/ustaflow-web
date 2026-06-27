@@ -12,7 +12,7 @@ export const useAuthStore = create((set) => ({
     company: 'UstaFlow',
   },
   isAuth: true,
-  login: (email, password) => {
+  login: () => {
     set({ isAuth: true });
   },
   logout: () => {

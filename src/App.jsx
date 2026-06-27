@@ -9,8 +9,6 @@ import { Dashboard } from './components/Dashboard';
 import { OrdersPage } from './components/OrdersPage';
 import { WorkersPage } from './components/WorkersPage';
 import { PaymentsPage } from './components/PaymentsPage';
-import { AnalyticsPage } from './components/AnalyticsPage';
-import { LiveMapView } from './components/LiveMapView';
 import { InteractiveMap } from './components/InteractiveMap';
 import { CustomerPanel } from './components/CustomerPanel';
 import AiInsights from './components/AiInsights.jsx';

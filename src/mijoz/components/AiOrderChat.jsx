@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react'
 import { motion } from 'framer-motion'
-import { Bot, Send, Navigation, Loader2, User, Sparkles, CheckCircle2, X } from 'lucide-react'
+import { Bot, Send, Navigation, Loader2, User, CheckCircle2, X } from 'lucide-react'
 import { api } from '../../api'
 
 // Xizmatni matndan aniqlash uchun kalit so'zlar (backend ishlamasa, fallback)
@@ -117,7 +117,6 @@ export default function AiOrderChat({ services, onConfirm, onCancel }) {
   }
 
   function recommend(addr) {
-    const u = service.usta
     pushAi(`Ajoyib! Manzil: ${addr}. AI dispatcher tahlil qildi va eng mos ustani topdi:`)
     setTimeout(() => {
       setStage('confirm')

@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { useOrderStore } from '../store/orderStore';
 import { useNotificationStore } from '../store/notificationStore';
-import { formatCurrency, formatDate } from '../utils/constants';
+import { formatCurrency } from '../utils/constants';
 
 export const CustomerPanel = () => {
   const { orders, createOrder } = useOrderStore();
@@ -21,7 +21,7 @@ export const CustomerPanel = () => {
 
   const handleCreateOrder = (e) => {
     e.preventDefault();
-    const newOrder = createOrder({
+    createOrder({
       ...formData,
       clientName: formData.clientName,
       clientPhone: formData.clientPhone,

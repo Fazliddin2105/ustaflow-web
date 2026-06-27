@@ -7,7 +7,10 @@ Model birinchi marta yuklanadi (~470MB), keyin offline ishlaydi.
 """
 from __future__ import annotations
 
+import logging
 import threading
+
+logger = logging.getLogger(__name__)
 
 _MODEL_NAME = "intfloat/multilingual-e5-small"
 _model = None
@@ -57,7 +60,7 @@ def _ensure_model():
                 from sentence_transformers import SentenceTransformer
                 _model = SentenceTransformer(_MODEL_NAME)
             except Exception as e:  # noqa: BLE001
-                print("[ml] model yuklanmadi, fallback:", e)
+                logger.warning("Neyron model yuklanmadi, kalit-so'z fallback ishlatiladi: %s", e)
                 _load_failed = True
     return _model
 

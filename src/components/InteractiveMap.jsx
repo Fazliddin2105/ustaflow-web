@@ -5,29 +5,7 @@ import { useWorkerStore } from '../store/workerStore';
 import { useOrderStore } from '../store/orderStore';
 
 // Worker marker component with custom styling
-const WorkerMarker = ({ worker, isSelected, onSelect }) => {
-  const color = isSelected ? '#00f5a0' : '#00d9ff';
-  const iconComponent = () => (
-    <div
-      style={{
-        background: `linear-gradient(135deg, #00d9ff 0%, #00f5a0 100%)`,
-        border: `3px solid white`,
-        borderRadius: '50%',
-        width: '40px',
-        height: '40px',
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        fontSize: '20px',
-        boxShadow: `0 0 20px rgba(0, 217, 255, 0.8)`,
-        cursor: 'pointer',
-      }}
-      onClick={onSelect}
-    >
-      👷
-    </div>
-  );
-
+const WorkerMarker = ({ worker }) => {
   return (
     <Placemark
       key={worker.id}
@@ -113,7 +91,7 @@ export const InteractiveMap = () => {
     }, 5000); // Her 5 soniyada update
 
     return () => clearInterval(interval);
-  }, [realTimeTracking]);
+  }, [realTimeTracking, updateWorkerLocation]);
 
   const activeOrders = orders.filter(o => o.status === 'active');
   const activeWorkers = workers.filter(w => w.status !== 'inactive');

@@ -151,7 +151,7 @@ const HomePage = () => {
           So'nggi Buyurtmalar
         </h3>
         <div className="space-y-3">
-          {orders.slice(0, 3).map((order, idx) => (
+          {orders.slice(0, 3).map((order) => (
             <motion.div
               key={order.id}
               whileHover={{ x: 8 }}
